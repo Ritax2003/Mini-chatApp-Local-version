@@ -1,0 +1,1 @@
+pyinstaller --name chatApp --onefile --windowed test.py 
